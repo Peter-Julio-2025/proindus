@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ProIndus Solutions | Ingeniería, QA & Automatización</title>
+  <meta name="description" content="Servicios profesionales en QA & GMP, HVAC, Agua Purificada, Aire Comprimido, Automatización y Mantenimiento Industrial en Chile." />
+  <meta name="author" content="ProIndus Solutions" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--brand:#17395a; --brand-2:#0b2440; --accent:#2a72c7}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans",sans-serif}
+    .shadow-soft{box-shadow: 0 10px 25px rgba(0,0,0,.08)}
+  </style>
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "ProIndus Solutions",
+    "url": "https://www.proindussolutions.example",
+    "email": "proindussolutions@gmail.com",
+    "logo": "./logo.png",
+    "telephone": ["‪+56965957531‬", "‪+56978578642‬", "‪+56934656451‬"],
+    "sameAs": [],
+    "address": {"@type": "PostalAddress", "addressCountry": "CL"},
+    "department": [
+      {"@type":"Organization","name":"QA & GMP"},
+      {"@type":"Organization","name":"Automatización"},
+      {"@type":"Organization","name":"Mantenimiento"}
+    ]
+  }
+  </script>
+</head>
+<body class="bg-white text-slate-800">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/85 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <a href="#inicio" class="flex items-center gap-3">
+          <!-- Reemplaza src por ./logo.png -->
+          <img src="./logo.png" alt="ProIndus Solutions" class="h-8 w-auto" />
+          <span class="font-semibold tracking-tight text-[var(--brand)]">ProIndus Solutions</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6 text-sm">
+          <a href="#servicios" class="hover:text-[var(--brand)]">Servicios</a>
+          <a href="#equipo" class="hover:text-[var(--brand)]">Equipo</a>
+          <a href="#contacto" class="hover:text-[var(--brand)]">Contacto</a>
+          <a href="mailto:proindussolutions@gmail.com" class="px-4 py-2 rounded-xl bg-[var(--brand)] text-white hover:bg-[var(--brand-2)]">Cotizar</a>
+        </nav>
+        <button id="menuBtn" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg border border-slate-300" aria-label="Abrir menú">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+      <div id="mobileMenu" class="md:hidden hidden pb-4">
+        <div class="flex flex-col gap-2 text-sm">
+          <a href="#servicios" class="py-2">Servicios</a>
+          <a href="#equipo" class="py-2">Equipo</a>
+          <a href="#contacto" class="py-2">Contacto</a>
+          <a href="mailto:proindussolutions@gmail.com" class="py-2">Cotizar</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="relative overflow-hidden">
+    <div class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h1 class="text-3xl md:text-5xl font-bold leading-tight text-[var(--brand)]">Ingeniería, QA & Automatización para la industria</h1>
+        <p class="mt-4 text-slate-600">QA & GMP, HVAC, Agua Purificada, Aire Comprimido, Automatización con Python/SCADA y Mantenimiento. Soluciones técnicas y normativas listas para auditar.</p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#contacto" class="px-5 py-3 rounded-xl bg-[var(--brand)] text-white hover:bg-[var(--brand-2)] shadow-soft">Solicitar cotización</a>
+          <a href="https://wa.me/56965957531" target="_blank" class="px-5 py-3 rounded-xl border border-slate-300 hover:border-[var(--brand)]">WhatsApp</a>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="rounded-3xl border border-slate-200 p-6 md:p-10 shadow-soft bg-gradient-to-br from-slate-50 to-white">
+          <ul class="grid grid-cols-2 gap-4 text-sm">
+            <li class="p-4 bg-white rounded-2xl border">QA & GMP</li>
+            <li class="p-4 bg-white rounded-2xl border">HVAC & Salas limpias</li>
+            <li class="p-4 bg-white rounded-2xl border">Agua purificada</li>
+            <li class="p-4 bg-white rounded-2xl border">Aire comprimido</li>
+            <li class="p-4 bg-white rounded-2xl border">SCADA & Dashboards</li>
+            <li class="p-4 bg-white rounded-2xl border">Mantenimiento</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="bg-slate-50 border-y border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl md:text-3xl font-bold text-[var(--brand)]">Servicios</h2>
+      <p class="mt-2 text-slate-600 max-w-3xl">Asesoría y ejecución con foco en cumplimiento normativo, confiabilidad operativa y datos accionables.</p>
+      <div class="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-6 border shadow-soft">
+          <h3 class="font-semibold">QA & GMP</h3>
+          <ul class="mt-2 list-disc pl-5 text-sm text-slate-600">
+            <li>Revisión de SMF, SOP, URS y protocolos IQ/OQ/PQ</li>
+            <li>Auditorías internas y planes CAPA</li>
+            <li>Documentación y control de cambios</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border shadow-soft">
+          <h3 class="font-semibold">HVAC y Salas Limpias</h3>
+          <ul class="mt-2 list-disc pl-5 text-sm text-slate-600">
+            <li>Clasificación y balanceo de salas</li>
+            <li>Pruebas de humo y conteo de partículas</li>
+            <li>Flujo de aire, presión diferencial y layouts</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border shadow-soft">
+          <h3 class="font-semibold">Agua Purificada</h3>
+          <ul class="mt-2 list-disc pl-5 text-sm text-slate-600">
+            <li>Estrategias de sanitización térmica/ozono</li>
+            <li>Plan de muestreo y cumplimiento USP</li>
+            <li>Diagnóstico de conductividad y TOC</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border shadow-soft">
+          <h3 class="font-semibold">Aire Comprimido</h3>
+          <ul class="mt-2 list-disc pl-5 text-sm text-slate-600">
+            <li>Calidad ISO 8573, filtración y secado</li>
+            <li>Selección de compresores y validación</li>
+            <li>Monitoreo y verificación microbiológica</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border shadow-soft">
+          <h3 class="font-semibold">Automatización & Python Industrial</h3>
+          <ul class="mt-2 list-disc pl-5 text-sm text-slate-600">
+            <li>Dashboards y visualización de datos</li>
+            <li>Integraciones SCADA y APIs</li>
+            <li>Scripts para análisis y reportabilidad</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border shadow-soft">
+          <h3 class="font-semibold">Mantenimiento & Operaciones</h3>
+          <ul class="mt-2 list-disc pl-5 text-sm text-slate-600">
+            <li>Planes preventivos/correctivos</li>
+            <li>Coordinación de terreno y seguridad</li>
+            <li>Estandarización con checklists y SOP</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Equipo -->
+  <section id="equipo" class="bg-white">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl md:text-3xl font-bold text-[var(--brand)]">Equipo Profesional</h2>
+      <p class="mt-2 text-slate-600">Consultoría senior con experiencia en industria farmacéutica e industrial.</p>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <!-- Pedro -->
+        <article class="border rounded-2xl p-6 bg-white shadow-soft">
+          <h3 class="font-semibold">👨‍🔧 Pedro Urrutia Castillo</h3>
+          <p class="text-sm text-slate-500 mt-1">Ingeniero Industrial | QA & GMP | Agua, HVAC y Aire Comprimido</p>
+          <p class="text-sm mt-3 text-slate-700">Especialista en aseguramiento de la calidad y cumplimiento GMP. Amplia experiencia en revisión documental (SMF, SOP, URS, protocolos IQ/OQ/PQ), control de áreas clasificadas y utilidades críticas. Lidera auditorías internas, identifica no conformidades y ejecuta planes de acción.</p>
+          <p class="text-xs mt-3 text-slate-600"><strong>Áreas clave:</strong> GMP, HVAC, Agua Purificada, IQ/OQ/PQ, QA, documentación técnica.</p>
+        </article>
+        <!-- Peter -->
+        <article class="border rounded-2xl p-6 bg-white shadow-soft">
+          <h3 class="font-semibold">👨‍💻 Peter Osorio Ramirez</h3>
+          <p class="text-sm text-slate-500 mt-1">Desarrollador Full Stack | Automatización & Python Industrial</p>
+          <p class="text-sm mt-3 text-slate-700">Ingeniero industrial con foco en soluciones digitales: plataformas SCADA, dashboards, scripts en Python para análisis y automatización de reportes. Experto en bases de datos, APIs y tecnologías web (Node.js, React, HTML/CSS/JS).</p>
+          <p class="text-xs mt-3 text-slate-600"><strong>Áreas clave:</strong> Automatización con Python, desarrollo web, SCADA, visualización de datos, integración industrial.</p>
+        </article>
+        <!-- Jesús -->
+        <article class="border rounded-2xl p-6 bg-white shadow-soft">
+          <h3 class="font-semibold">👷‍♂ Jesús Fuenmayor</h3>
+          <p class="text-sm text-slate-500 mt-1">Ingeniero de Ejecución Industrial | Gestión de mantenimiento y operaciones</p>
+          <p class="text-sm mt-3 text-slate-700">Experto en ejecución de proyectos, mantenimiento preventivo/correctivo, control de procesos y documentación operativa. Coordina con producción, calidad y mantención con enfoque en mejora continua y cumplimiento.</p>
+          <p class="text-xs mt-3 text-slate-600"><strong>Áreas clave:</strong> Mantenimiento industrial, operaciones, documentación, soporte técnico, coordinación de terreno.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="bg-slate-50 border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 py-16">
+      <h2 class="text-2xl md:text-3xl font-bold text-[var(--brand)]">Contacto</h2>
+      <div class="mt-8 grid md:grid-cols-2 gap-10 items-start">
+        <form class="bg-white border rounded-2xl p-6 shadow-soft" action="mailto:proindussolutions@gmail.com" method="post" enctype="text/plain">
+          <div class="grid gap-4">
+            <label class="text-sm">Nombre
+              <input required type="text" name="nombre" class="mt-1 w-full border rounded-xl px-4 py-2 focus:outline-none focus:ring-2 focus:ring-[var(--accent)]" placeholder="Tu nombre" />
+            </label>
+            <label class="text-sm">Correo
+              <input required type="email" name="correo" class="mt-1 w-full border rounded-xl px-4 py-2 focus:outline-none focus:ring-2 focus:ring-[var(--accent)]" placeholder="tu@empresa.com" />
+            </label>
+            <label class="text-sm">Mensaje
+              <textarea required name="mensaje" rows="4" class="mt-1 w-full border rounded-xl px-4 py-2 focus:outline-none focus:ring-2 focus:ring-[var(--accent)]" placeholder="Cuéntanos qué necesitas"></textarea>
+            </label>
+            <button type="submit" class="px-5 py-3 rounded-xl bg-[var(--brand)] text-white hover:bg-[var(--brand-2)]">Enviar</button>
+          </div>
+          <p class="text-xs text-slate-500 mt-3">Al enviar aceptas ser contactado por correo o teléfono.</p>
+        </form>
+        <div class="space-y-4">
+          <div class="bg-white border rounded-2xl p-6 shadow-soft">
+            <h3 class="font-semibold">Datos de contacto</h3>
+            <ul class="mt-3 text-sm text-slate-700 space-y-2">
+              <li><strong>Correo:</strong> <a class="text-[var(--accent)]" href="mailto:proindussolutions@gmail.com">proindussolutions@gmail.com</a></li>
+              <li><strong>Teléfonos:</strong> 
+                <a class="text-[var(--accent)]" href="https://wa.me/56965957531" target="_blank">+56 9 6595 7531</a> · 
+                <a class="text-[var(--accent)]" href="https://wa.me/56978578642" target="_blank">+56 9 7857 8642</a> · 
+                <a class="text-[var(--accent)]" href="https://wa.me/56934656451" target="_blank">+56 9 3465 6451</a>
+              </li>
+            </ul>
+          </div>
+          <div class="bg-white border rounded-2xl p-6 shadow-soft">
+            <h3 class="font-semibold">Por qué elegirnos</h3>
+            <ul class="mt-3 list-disc pl-5 text-sm text-slate-700 space-y-1">
+              <li>Experiencia comprobada en industria farmacéutica</li>
+              <li>Cumplimiento normativo y documentación lista para auditoría</li>
+              <li>Automatización y datos para mejorar decisiones</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 py-8 text-sm flex flex-col md:flex-row items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <img src="./logo.png" alt="ProIndus Solutions" class="h-6 w-auto" />
+        <span class="text-slate-600">© <span id="year"></span> ProIndus Solutions. Todos los derechos reservados.</span>
+      </div>
+      <div class="text-slate-500">Ingeniería, QA & Automatización</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn?.addEventListener('click', ()=> menu.classList.toggle('hidden'))
+  </script>
+</body>
+</html>
